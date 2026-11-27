@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="mailto:lecarnaquemauricioangel@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
-  <a href="tel:+51946161745"><img src="https://img.shields.io/badge/Celular-%2B51%20946%20161%20745-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Celular +51 946 161 745" /></a>
+  <a href="https://wa.me/51946161745"><img src="https://img.shields.io/badge/WhatsApp-%2B51_946_161_745-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +51 946 161 745" /></a>
   <a href="https://www.linkedin.com/in/angel-lecarnaque-53483044b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=lecarnaquemauricioangel-cmd&style=for-the-badge&color=0b2f3a&label=VISITAS" alt="Visitas" />
 </p>

@@ -80,6 +80,7 @@ const angel = {
 | 🦷 [**Sonrisa Imperial**](https://github.com/lecarnaquemauricioangel-cmd/sonrisa-imperial) | Landing de clínica dental para agendar citas, con formulario validado en navegador y en servidor que guarda cada solicitud para Excel. | HTML · CSS · JS · PHP · Vercel |
 | 💬 [**Agente Dental**](https://github.com/lecarnaquemauricioangel-cmd/agente-dental) | Sonríe Dental: carrusel de Instagram y agente cotizador con revisión humana. | Next.js |
 | 🛒 [**Punto de Venta**](https://github.com/lecarnaquemauricioangel-cmd/punto-de-venta) · [demo](https://punto-de-venta-green.vercel.app) | Sistema de ventas para bodegas que funciona sin internet: total, vuelto, reportes y alertas de stock. | HTML · CSS · JavaScript |
+| 🧰 [**Ferretería El Constructor**](https://github.com/lecarnaquemauricioangel-cmd/ferreteria-el-constructor) | Sistema de ventas e inventario de escritorio: ventas con carrito que descuentan stock en una sola transacción, CRUD de productos, panel de indicadores, historial y reportes SQL. Modelo de datos en Data Modeler. | Java · Oracle 21c · SQL · JDBC · Swing |
 
 ---
 
@@ -87,7 +88,7 @@ const angel = {
 
 <p align="center">
   <b>Lenguajes</b><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php,html,css&perline=6" alt="Lenguajes" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,php,html,css&perline=7" alt="Lenguajes" />
 </p>
 <p align="center">
   <b>Frontend</b><br/>

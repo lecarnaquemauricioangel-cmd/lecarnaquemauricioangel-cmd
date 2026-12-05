@@ -1,6 +1,6 @@
 // Genera assets/stats.svg con datos reales de GitHub.
 // Uso: GITHUB_TOKEN=... node scripts/stats.js
-// En GitHub lo corre la Action .github/workflows/stats.yml cada 12 horas.
+// En GitHub lo corre la Action .github/workflows/stats.yml todos los dias.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { C, svg, esc } from './tokens.js';
 import { A, defs, backdrop, glass, txt, heading } from './aurora.js';

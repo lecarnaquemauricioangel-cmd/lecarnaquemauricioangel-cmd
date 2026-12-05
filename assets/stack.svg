@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="411" viewBox="0 0 840 411" role="img" aria-label="Tecnologías que uso">
+<title>Tecnologías que uso</title>
+<style>
+  .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .rise { animation: rise .8s ease-out both; }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+  @keyframes blink { 0%,50% { opacity: 1 } 51%,100% { opacity: 0 } }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+</style>
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5EF0D2"/><stop offset=".5" stop-color="#4F8CFF"/><stop offset="1" stop-color="#A97CFF"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5EF0D2" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/><stop offset="1" stop-color="#A97CFF" stop-opacity=".45"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+  </pattern>
+</defs>
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .drift1 { animation: d1 14s ease-in-out infinite; }
+  .drift2 { animation: d2 18s ease-in-out infinite; }
+  .spin { animation: spin 22s linear infinite; transform-origin: center; transform-box: fill-box; }
+  .spinr { animation: spin 30s linear infinite reverse; transform-origin: center; transform-box: fill-box; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .up { animation: up .9s ease-out both; }
+  @keyframes d1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-40px,25px) } }
+  @keyframes d2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(35px,-20px) } }
+  @keyframes spin { to { transform: rotate(360deg) } }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .3 } }
+  @keyframes up { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+</style>
+<clipPath id="frame"><rect width="840" height="411" rx="22"/></clipPath>
+<g clip-path="url(#frame)">
+<rect width="840" height="411" fill="#070B14"/>
+<g filter="url(#blur)"><circle cx="800" cy="371" r="130" fill="#4F8CFF" opacity=".5" class="drift1"/>
+<circle cx="40" cy="60" r="110" fill="#5EF0D2" opacity=".5" class="drift2"/></g>
+<rect width="840" height="411" fill="url(#grid)"/>
+</g>
+<rect x=".5" y=".5" width="839" height="410" rx="22" fill="none" stroke="url(#edge)"/>
+<text x="28" y="50" class="s" font-size="22" fill="#F2F5FA" font-weight="700">Tecnologías</text>
+<rect x="28" y="60" width="42" height="3" rx="1.5" fill="url(#grad)"/>
+<text x="174" y="50" class="s" font-size="13" fill="#6F7A8C" >31 herramientas que uso</text>
+<rect x="24" y="74" width="792" height="317" rx="18" fill="rgba(255,255,255,0.045)" stroke="url(#edge)"/>
+<circle cx="56" cy="107" r="5" fill="#5EF0D2"/>
+<circle cx="56" cy="107" r="11" fill="#5EF0D2" opacity=".18"/>
+<text x="76" y="112" class="s" font-size="15" fill="#F2F5FA" font-weight="600">Lenguajes</text>
+<rect x="220" y="92" width="96" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="268" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">TypeScript</text>
+<rect x="324" y="92" width="96" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="372" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">JavaScript</text>
+<rect x="428" y="92" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="462" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Python</text>
+<rect x="504" y="92" width="54" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="531" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Java</text>
+<rect x="566" y="92" width="47" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="589.5" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">SQL</text>
+<rect x="621" y="92" width="54" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="648" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">HTML</text>
+<rect x="683" y="92" width="47" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="706.5" y="110.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">CSS</text><line x1="40" y1="132.5" x2="800" y2="132.5" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="56" cy="159.5" r="5" fill="#4F8CFF"/>
+<circle cx="56" cy="159.5" r="11" fill="#4F8CFF" opacity=".18"/>
+<text x="76" y="164.5" class="s" font-size="15" fill="#F2F5FA" font-weight="600">Frontend</text>
+<rect x="220" y="144.5" width="82" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="261" y="163.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">React 19</text>
+<rect x="310" y="144.5" width="75" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="347.5" y="163.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Next.js</text>
+<rect x="393" y="144.5" width="110" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="448" y="163.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Tailwind CSS</text>
+<rect x="511" y="144.5" width="54" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="538" y="163.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Vite</text>
+<rect x="573" y="144.5" width="82" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="614" y="163.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Recharts</text><line x1="40" y1="185" x2="800" y2="185" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="56" cy="212" r="5" fill="#A97CFF"/>
+<circle cx="56" cy="212" r="11" fill="#A97CFF" opacity=".18"/>
+<text x="76" y="217" class="s" font-size="15" fill="#F2F5FA" font-weight="600">IA y visión</text>
+<rect x="220" y="197" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="254" y="215.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">OpenCV</text>
+<rect x="296" y="197" width="110" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="351" y="215.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">scikit-learn</text>
+<rect x="414" y="197" width="75" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="451.5" y="215.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">PyTorch</text>
+<rect x="497" y="197" width="89" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="541.5" y="215.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">MediaPipe</text>
+<rect x="594" y="197" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="628" y="215.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">YOLOv8</text>
+<rect x="670" y="197" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="704" y="215.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Pandas</text><line x1="40" y1="237.5" x2="800" y2="237.5" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="56" cy="264.5" r="5" fill="#FF7AC6"/>
+<circle cx="56" cy="264.5" r="11" fill="#FF7AC6" opacity=".18"/>
+<text x="76" y="269.5" class="s" font-size="15" fill="#F2F5FA" font-weight="600">Datos y backend</text>
+<rect x="220" y="249.5" width="96" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="268" y="268.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Oracle 21c</text>
+<rect x="324" y="249.5" width="82" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="365" y="268.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Firebase</text>
+<rect x="414" y="249.5" width="54" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="441" y="268.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">JDBC</text>
+<rect x="476" y="249.5" width="61" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="506.5" y="268.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Flask</text>
+<rect x="545" y="249.5" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="579" y="268.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">NestJS</text><line x1="40" y1="290" x2="800" y2="290" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="56" cy="317" r="5" fill="#5EF0D2"/>
+<circle cx="56" cy="317" r="11" fill="#5EF0D2" opacity=".18"/>
+<text x="76" y="322" class="s" font-size="15" fill="#F2F5FA" font-weight="600">Herramientas</text>
+<rect x="220" y="302" width="47" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="243.5" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Git</text>
+<rect x="275" y="302" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="309" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">GitHub</text>
+<rect x="351" y="302" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="385" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Vercel</text>
+<rect x="427" y="302" width="68" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="461" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Docker</text>
+<rect x="503" y="302" width="75" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="540.5" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">VS Code</text>
+<rect x="586" y="302" width="82" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="627" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">NetBeans</text>
+<rect x="676" y="302" width="75" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="713.5" y="320.75" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Arduino</text>
+<rect x="220" y="338.5" width="110" height="28.5" rx="14.25" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="275" y="357.25" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="middle">Data Modeler</text>
+</svg>

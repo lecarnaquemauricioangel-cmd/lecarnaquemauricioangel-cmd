@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="322" viewBox="0 0 410 322" role="img" aria-label="Proyecto Alerta Académica — Predicción de rendimiento">
+<title>Proyecto Alerta Académica — Predicción de rendimiento</title>
+<style>
+  .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .rise { animation: rise .8s ease-out both; }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+  @keyframes blink { 0%,50% { opacity: 1 } 51%,100% { opacity: 0 } }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+</style>
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5EF0D2"/><stop offset=".5" stop-color="#4F8CFF"/><stop offset="1" stop-color="#A97CFF"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5EF0D2" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/><stop offset="1" stop-color="#A97CFF" stop-opacity=".45"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+  </pattern>
+</defs>
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .drift1 { animation: d1 14s ease-in-out infinite; }
+  .drift2 { animation: d2 18s ease-in-out infinite; }
+  .spin { animation: spin 22s linear infinite; transform-origin: center; transform-box: fill-box; }
+  .spinr { animation: spin 30s linear infinite reverse; transform-origin: center; transform-box: fill-box; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .up { animation: up .9s ease-out both; }
+  @keyframes d1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-40px,25px) } }
+  @keyframes d2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(35px,-20px) } }
+  @keyframes spin { to { transform: rotate(360deg) } }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .3 } }
+  @keyframes up { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+</style>
+<linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#FF7AC6"/></linearGradient>
+<clipPath id="card"><rect width="410" height="322" rx="20"/></clipPath>
+<g clip-path="url(#card)">
+<rect width="410" height="322" fill="#070B14"/>
+<rect width="410" height="118" fill="url(#cover)" opacity=".9"/>
+<circle cx="60" cy="128" r="70" fill="#ffffff" opacity=".08"/>
+<circle cx="370" cy="-10" r="60" fill="#ffffff" opacity=".1"/>
+<rect y="78" width="410" height="40" fill="#070B14" opacity=".15"/>
+<rect x="18" y="16" width="120" height="26.5" rx="13.25" fill="rgba(7,11,20,0.35)" stroke="rgba(255,255,255,0.25)"/>
+<text x="78" y="33.03" class="s" font-size="10.5" fill="#ffffff" text-anchor="middle">Machine Learning</text>
+<path d="M306 83L328 59L344 69L372 37" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="372" cy="37" r="4" fill="#fff"/><path d="M302 31v54h76" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<rect x=".5" y=".5" width="409" height="321" rx="20" fill="none" stroke="url(#edge)"/>
+<text x="22" y="152" class="s" font-size="21" fill="#F2F5FA" font-weight="700">Alerta Académica</text>
+<text x="22" y="172" class="s" font-size="12.5" fill="#4F8CFF" font-weight="600">Predicción de rendimiento</text>
+<text x="22" y="194" class="s" font-size="13" fill="#AAB4C3" >Analiza datos de estudiantes y predice su</text>
+<text x="22" y="213" class="s" font-size="13" fill="#AAB4C3" >rendimiento académico para actuar a tiempo.</text>
+<rect x="22" y="240" width="63" height="27" rx="13.5" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="53.5" y="257.46" class="s" font-size="11" fill="#F2F5FA" text-anchor="middle">Python</text>
+<rect x="91" y="240" width="69" height="27" rx="13.5" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="125.5" y="257.46" class="s" font-size="11" fill="#F2F5FA" text-anchor="middle">PyTorch</text>
+<rect x="166" y="240" width="75" height="27" rx="13.5" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+<text x="203.5" y="257.46" class="s" font-size="11" fill="#F2F5FA" text-anchor="middle">Firebase</text>
+<line x1="22" y1="284" x2="388" y2="284" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="22" y="307" class="s" font-size="11.5" fill="#6F7A8C" >alerta-academica</text>
+<text x="388" y="307" class="s" font-size="12.5" fill="#F2F5FA" text-anchor="end" font-weight="600">Ver proyecto →</text>
+</svg>

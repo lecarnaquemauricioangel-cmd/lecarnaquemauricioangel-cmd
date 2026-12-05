@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Mi camino — formación, proyectos y experiencia">
+<title>Mi camino — formación, proyectos y experiencia</title>
+<style>
+  .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .rise { animation: rise .8s ease-out both; }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+  @keyframes blink { 0%,50% { opacity: 1 } 51%,100% { opacity: 0 } }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+</style>
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5EF0D2"/><stop offset=".5" stop-color="#4F8CFF"/><stop offset="1" stop-color="#A97CFF"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5EF0D2" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/><stop offset="1" stop-color="#A97CFF" stop-opacity=".45"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+  </pattern>
+</defs>
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .drift1 { animation: d1 14s ease-in-out infinite; }
+  .drift2 { animation: d2 18s ease-in-out infinite; }
+  .spin { animation: spin 22s linear infinite; transform-origin: center; transform-box: fill-box; }
+  .spinr { animation: spin 30s linear infinite reverse; transform-origin: center; transform-box: fill-box; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .up { animation: up .9s ease-out both; }
+  @keyframes d1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-40px,25px) } }
+  @keyframes d2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(35px,-20px) } }
+  @keyframes spin { to { transform: rotate(360deg) } }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .3 } }
+  @keyframes up { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+</style>
+<clipPath id="frame"><rect width="840" height="300" rx="22"/></clipPath>
+<g clip-path="url(#frame)">
+<rect width="840" height="300" fill="#070B14"/>
+<g filter="url(#blur)"><circle cx="80" cy="280" r="120" fill="#A97CFF" opacity=".5" class="drift2"/>
+<circle cx="760" cy="20" r="120" fill="#5EF0D2" opacity=".5" class="drift1"/></g>
+<rect width="840" height="300" fill="url(#grid)"/>
+</g>
+<rect x=".5" y=".5" width="839" height="299" rx="22" fill="none" stroke="url(#edge)"/>
+<text x="28" y="50" class="s" font-size="22" fill="#F2F5FA" font-weight="700">Mi camino</text>
+<rect x="28" y="60" width="42" height="3" rx="1.5" fill="url(#grad)"/>
+<text x="150" y="50" class="s" font-size="13" fill="#6F7A8C" >Talara, Piura – Perú</text>
+<line x1="117.75" y1="98" x2="722.25" y2="98" stroke="url(#grad)" stroke-width="2" stroke-opacity=".7"/>
+<circle cx="117.75" cy="98" r="8" fill="#070B14" stroke="url(#grad)" stroke-width="2.5"/>
+<g class="up" style="animation-delay:0s">
+<rect x="24" y="130" width="187.5" height="140" rx="16" fill="rgba(255,255,255,0.045)" stroke="url(#edge)"/>
+<text x="44" y="160" class="s" font-size="11" fill="#6F7A8C" letter-spacing="1.2" font-weight="600">FORMACIÓN</text>
+<text x="44" y="190" class="s" font-size="20" fill="#F2F5FA" font-weight="700">SENATI</text>
+<text x="44" y="214" class="s" font-size="13.5" fill="#AAB4C3" >Ingeniería de Software</text>
+<text x="44" y="235" class="s" font-size="13.5" fill="#AAB4C3" >con IA · ciclo IV</text>
+</g>
+<circle cx="319.25" cy="98" r="8" fill="#070B14" stroke="url(#grad)" stroke-width="2.5"/>
+<g class="up" style="animation-delay:0.15s">
+<rect x="225.5" y="130" width="187.5" height="140" rx="16" fill="rgba(255,255,255,0.045)" stroke="url(#edge)"/>
+<text x="245.5" y="160" class="s" font-size="11" fill="#6F7A8C" letter-spacing="1.2" font-weight="600">PROYECTOS</text>
+<text x="245.5" y="190" class="s" font-size="20" fill="#F2F5FA" font-weight="700">IA y datos</text>
+<text x="245.5" y="214" class="s" font-size="13.5" fill="#AAB4C3" >Visión computacional,</text>
+<text x="245.5" y="235" class="s" font-size="13.5" fill="#AAB4C3" >ML y sistemas Oracle</text>
+</g>
+<circle cx="520.75" cy="98" r="15" fill="none" stroke="#5EF0D2" class="pulse"/><circle cx="520.75" cy="98" r="8" fill="#5EF0D2" stroke="url(#grad)" stroke-width="2.5"/>
+<g class="up" style="animation-delay:0.3s">
+<rect x="427" y="130" width="187.5" height="140" rx="16" fill="rgba(255,255,255,0.08)" stroke="url(#edge)"/>
+<text x="447" y="160" class="s" font-size="11" fill="#5EF0D2" letter-spacing="1.2" font-weight="600">AGO 2026 – HOY</text>
+<text x="447" y="190" class="s" font-size="20" fill="#F2F5FA" font-weight="700">Sublitex</text>
+<text x="447" y="214" class="s" font-size="13.5" fill="#AAB4C3" >Practicante Frontend</text>
+<text x="447" y="235" class="s" font-size="13.5" fill="#AAB4C3" >en un equipo de 10</text>
+</g>
+<circle cx="722.25" cy="98" r="8" fill="#070B14" stroke="url(#grad)" stroke-width="2.5"/>
+<g class="up" style="animation-delay:0.44999999999999996s">
+<rect x="628.5" y="130" width="187.5" height="140" rx="16" fill="rgba(255,255,255,0.045)" stroke="url(#edge)"/>
+<text x="648.5" y="160" class="s" font-size="11" fill="#6F7A8C" letter-spacing="1.2" font-weight="600">PRÓXIMO PASO</text>
+<text x="648.5" y="190" class="s" font-size="20" fill="#F2F5FA" font-weight="700">Full stack</text>
+<text x="648.5" y="214" class="s" font-size="13.5" fill="#AAB4C3" >Backend con NestJS</text>
+<text x="648.5" y="235" class="s" font-size="13.5" fill="#AAB4C3" >y APIs REST</text>
+</g>
+</svg>

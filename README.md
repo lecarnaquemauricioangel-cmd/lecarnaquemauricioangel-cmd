@@ -1,123 +1,23 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Angel Lecarnaque – Desarrollador Frontend" />
-</p>
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Angel Lecarnaque — Desarrollador Frontend e Ingeniería de Software con IA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=5EF0D2&center=true&vCenter=true&width=760&lines=Frontend%20con%20Next.js%2C%20React%20y%20TypeScript;Visi%C3%B3n%20computacional%20y%20Machine%20Learning%20con%20Python;Bases%20de%20datos%20con%20Oracle%2C%20SQL%20y%20Java;Camino%20a%20full%20stack%20con%20NestJS" alt="Lo que hago" />
+  <p>
+    <a href="mailto:lecarnaquemauricioangel@gmail.com"><img src="https://img.shields.io/badge/Correo-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Correo" /></a>
+    <a href="https://www.linkedin.com/in/angel-lecarnaque-53483044b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <img src="https://komarev.com/ghpvc/?username=lecarnaquemauricioangel-cmd&style=flat-square&color=0b2f3a&label=visitas" alt="Visitas" />
+  </p>
+  <img src="./assets/about.svg" width="100%" alt="Sobre mí" />
+  <img src="./assets/stack.svg" width="100%" alt="Tecnologías que uso" />
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=5EF0D2&center=true&vCenter=true&width=760&lines=Frontend+con+Next.js%2C+React+y+TypeScript+%E2%9A%9B%EF%B8%8F;Visi%C3%B3n+computacional+y+Machine+Learning+con+Python+%F0%9F%A4%96;Bases+de+datos+con+Oracle%2C+SQL+y+Java+%F0%9F%97%84%EF%B8%8F;Practicante+Frontend+en+Sublitex+%F0%9F%9A%80;Camino+a+full+stack+%F0%9F%94%A5" alt="Typing SVG" />
-</p>
+<h3>Proyectos destacados</h3>
 
-<p align="center">
-  <a href="mailto:lecarnaquemauricioangel@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
-  <a href="https://wa.me/51946161745"><img src="./assets/whatsapp.svg" height="28" alt="WhatsApp +51 946 161 745" /></a>
-  <a href="https://www.linkedin.com/in/angel-lecarnaque-53483044b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lecarnaquemauricioangel-cmd&style=for-the-badge&color=0b2f3a&label=VISITAS" alt="Visitas" />
-</p>
+<p align="center"><a href="https://github.com/lecarnaquemauricioangel-cmd/ferreteria-el-constructor"><img src="./assets/project-ferreteria.svg" width="410" alt="Ferretería El Constructor — Ventas e inventario" /></a> <a href="https://github.com/lecarnaquemauricioangel-cmd/streamflix-admin"><img src="./assets/project-streamflix.svg" width="410" alt="StreamFlix Admin — Gestión de streaming" /></a></p>
+<p align="center"><a href="https://github.com/lecarnaquemauricioangel-cmd/flotavision-suv"><img src="./assets/project-flotavision.svg" width="410" alt="FlotaVisión — Clasificación de vehículos" /></a> <a href="https://github.com/lecarnaquemauricioangel-cmd/fire-smoke-detection-ai"><img src="./assets/project-fire.svg" width="410" alt="Fire &amp; Smoke AI — Detección en tiempo real" /></a></p>
+<p align="center"><a href="https://github.com/lecarnaquemauricioangel-cmd/gesture-arduino-ai"><img src="./assets/project-gesture.svg" width="410" alt="Gesture Arduino AI — Control por gestos" /></a> <a href="https://github.com/lecarnaquemauricioangel-cmd/alerta-academica"><img src="./assets/project-alerta.svg" width="410" alt="Alerta Académica — Predicción de rendimiento" /></a></p>
 
----
-
-## 👨‍💻 Sobre mí
-
-```ts
-const angel = {
-  rol: "Desarrollador Frontend (Practicante) @ Sublitex",
-  estudios: "Ingeniería de Software con IA – SENATI (Semestre IV)",
-  ubicacion: "Talara, Piura – Perú",
-  stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-  ia: ["Python", "OpenCV", "scikit-learn", "Pandas"],
-  basesDeDatos: ["Oracle", "SQL", "Firebase"],
-  ahoraAprendiendo: "Backend con NestJS para ser full stack",
-  idiomas: { español: "nativo", inglés: "básico" },
-};
-```
-
-- 🔭 Construyo el frontend de un sistema web de asistencia y seguimiento de practicantes, en un equipo de **10 desarrolladores**.
-- 🤖 Me apasiona juntar la web con la **visión computacional** y el **Machine Learning**.
-- 🌱 El próximo año asumo también el rol de **backend**.
-
----
-
-## 🌐 Áreas de especialización
-
-- **Frontend moderno:** React 19, TypeScript, Next.js, Tailwind CSS y Vite.
-- **Bases de datos y backend:** Oracle Database 21c, SQL (JOIN, subconsultas, vistas y transacciones), modelado de datos con Data Modeler y Java con JDBC.
-- **Visión artificial en el navegador:** MediaPipe (seguimiento de manos) e inferencia en tiempo real.
-- **IoT / Edge:** comunicación con Arduino desde el navegador con Web Serial API y detección con YOLOv8.
-- **Machine Learning con Python:** OpenCV, scikit-learn, PyTorch, Pandas y Matplotlib.
-
----
-
-## 💼 Experiencia
-
-<table>
-<tr>
-<td width="70%">
-
-### Desarrollador Frontend (Practicante) — **Sublitex**
-`Ago 2026 – Actualidad` · Next.js · React · TypeScript · Tailwind CSS · Recharts
-
-- Construí gran parte del **módulo de Cursos**: catálogo con paginación, inscripción de practicantes y navegación entre lecciones.
-- Implementé el **flujo de justificación de asistencia**, filtros por periodo académico y modales adaptables a celulares.
-- Integro las pantallas con la **API REST (NestJS)** y trabajo con ramas, pull requests y commits convencionales.
-
-</td>
-<td width="30%" align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&perline=2" alt="Stack" />
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Proyectos destacados
-
-| Proyecto | Qué hace | Tecnologías |
-| :--- | :--- | :--- |
-| 🧰 [**Ferretería El Constructor**](https://github.com/lecarnaquemauricioangel-cmd/ferreteria-el-constructor) | Sistema de ventas e inventario de escritorio: ventas con carrito que descuentan stock en una sola transacción, CRUD de productos, panel de indicadores, historial y reportes SQL. Modelo de datos en Data Modeler. | Java · Oracle 21c · SQL · JDBC · Swing |
-| 🚗 [**FlotaVisión**](https://github.com/lecarnaquemauricioangel-cmd/flotavision-suv) | Detecta vehículos desde una cámara cenital, mide largo, ancho y área en metros y los clasifica (compacto, sedán, SUV, pickup). Comparé k-NN y Árbol de decisión. | Python · OpenCV · scikit-learn |
-| ✋ [**Gesture Arduino AI**](https://github.com/lecarnaquemauricioangel-cmd/gesture-arduino-ai) | Controla un Arduino con gestos de la mano desde el navegador. | JavaScript · MediaPipe · Web Serial |
-| 🔥 [**Fire & Smoke Detection AI**](https://github.com/lecarnaquemauricioangel-cmd/fire-smoke-detection-ai) | Detecta fuego y humo en video en tiempo real con alertas. | Python · YOLOv8 · Flask |
-| 📊 [**Alerta Académica**](https://github.com/lecarnaquemauricioangel-cmd/alerta-academica) | Predice el rendimiento de estudiantes con Machine Learning. | Python · PyTorch · Firebase |
-
----
-
-## 🛠️ Tecnologías
-
-<p align="center">
-  <b>Lenguajes</b><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css&perline=6" alt="Lenguajes" />
-</p>
-<p align="center">
-  <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&perline=4" alt="Frontend" />
-</p>
-<p align="center">
-  <b>IA y datos</b><br/>
-  <img src="https://skillicons.dev/icons?i=opencv,sklearn,pytorch,firebase&perline=4" alt="IA y datos" />
-</p>
-<p align="center">
-  <b>Herramientas</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,docker,vscode,arduino&perline=6" alt="Herramientas" />
-</p>
-
----
-
-## 📈 Mi actividad
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lecarnaquemauricioangel-cmd&show_icons=true&hide_border=true&bg_color=071a2b&title_color=5ef0d2&icon_color=5ef0d2&text_color=c8fff3&count_private=true" height="170" alt="Estadísticas" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lecarnaquemauricioangel-cmd&layout=compact&hide_border=true&bg_color=071a2b&title_color=5ef0d2&text_color=c8fff3" height="170" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lecarnaquemauricioangel-cmd&hide_border=true&background=071a2b&ring=5ef0d2&fire=6cb6ff&currStreakLabel=5ef0d2&sideLabels=c8fff3&dates=8fb8c7&currStreakNum=ffffff&sideNums=ffffff&locale=es" alt="Racha de contribuciones" />
-</p>
-
-<p align="center">
+<div align="center">
+  <img src="./assets/stats.svg" width="100%" alt="Estadísticas de GitHub" />
   <img src="https://raw.githubusercontent.com/lecarnaquemauricioangel-cmd/lecarnaquemauricioangel-cmd/output/snake-dark.svg" width="100%" alt="Serpiente comiéndose mis contribuciones" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2f3a,100:5ef0d2&height=110&section=footer" width="100%" alt="footer" />
-</p>
+  <img src="./assets/footer.svg" width="100%" alt="Gracias por visitar mi perfil" />
+</div>

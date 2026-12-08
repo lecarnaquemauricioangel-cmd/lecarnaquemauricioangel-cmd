@@ -47,7 +47,7 @@
 <rect x=".5" y=".5" width="839" height="329" rx="22" fill="none" stroke="url(#edge)"/>
 <text x="28" y="50" class="s" font-size="22" fill="#F2F5FA" font-weight="700">Actividad en GitHub</text>
 <rect x="28" y="60" width="42" height="3" rx="1.5" fill="url(#grad)"/>
-<text x="270" y="50" class="s" font-size="13" fill="#6F7A8C" >actualizado 6 dic 2026</text>
+<text x="270" y="50" class="s" font-size="13" fill="#6F7A8C" >actualizado 8 dic 2026</text>
 <rect x="24" y="86" width="214" height="104" rx="16" fill="rgba(255,255,255,0.045)" stroke="url(#edge)"/>
 <text x="44" y="132" class="s" font-size="30" fill="url(#grad)" font-weight="800">164</text>
 <text x="44" y="156" class="s" font-size="13.5" fill="#F2F5FA" font-weight="600">Contribuciones</text>
